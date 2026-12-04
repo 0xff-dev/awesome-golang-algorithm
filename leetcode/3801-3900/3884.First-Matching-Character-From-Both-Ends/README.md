@@ -1,28 +1,53 @@
 # [3884.First Matching Character From Both Ends][title]
 
-> [!WARNING|style:flat]
-> This question is temporarily unanswered if you have good ideas. Welcome to [Create Pull Request PR](https://github.com/kylesliu/awesome-golang-algorithm)
-
 ## Description
+You are given a string `s` of length `n` consisting of lowercase English letters.
+
+Return the smallest index `i` such that `s[i] == s[n - i - 1]`.
+
+If no such index exists, return -1.
 
 **Example 1:**
 
 ```
-Input: a = "11", b = "1"
-Output: "100"
+Input: s = "abcacbd"
+
+Output: 1
+
+Explanation:
+
+At index i = 1, s[1] and s[5] are both 'b'.
+
+No smaller index satisfies the condition, so the answer is 1.
 ```
 
-## 题意
-> ...
+**Example 2:**
 
-## 题解
+```
+Input: s = "abc"
 
-### 思路1
-> ...
-First Matching Character From Both Ends
-```go
+Output: 1
+
+Explanation:
+
+At index i = 1, the two compared positions coincide, so both characters are 'b'.
+
+No smaller index satisfies the condition, so the answer is 1.
 ```
 
+**Example 3:**
+
+```
+Input: s = "abcdab"
+
+Output: -1
+
+Explanation:
+
+For every index i, the characters at positions i and n - i - 1 are different.
+
+Therefore, no valid index exists, so the answer is -1.
+```
 
 ## 结语
 
