@@ -1,28 +1,57 @@
 # [3561.Resulting String After Adjacent Removals][title]
 
-> [!WARNING|style:flat]
-> This question is temporarily unanswered if you have good ideas. Welcome to [Create Pull Request PR](https://github.com/kylesliu/awesome-golang-algorithm)
-
 ## Description
+You are given a string `s` consisting of lowercase English letters.
+
+You **must** repeatedly perform the following operation while the string `s` has **at least** two **consecutive** characters:
+
+- Remove the **leftmost** pair of **adjacent** characters in the string that are **consecutive** in the alphabet, in either order (e.g., `'a'` and `'b'`, or `'b'` and `'a'`).
+- Shift the remaining characters to the left to fill the gap.
+
+Return the resulting string after no more operations can be performed.
+
+**Note**: Consider the alphabet as circular, thus `'a'` and `'z'` are consecutive.
+
 
 **Example 1:**
 
 ```
-Input: a = "11", b = "1"
-Output: "100"
+Input: s = "abc"
+
+Output: "c"
+
+Explanation:
+
+Remove "ab" from the string, leaving "c" as the remaining string.
+No further operations are possible. Thus, the resulting string after all possible removals is "c".
 ```
 
-## 题意
-> ...
+**Example 2:**
 
-## 题解
+```
+Input: s = "adcb"
 
-### 思路1
-> ...
-Resulting String After Adjacent Removals
-```go
+Output: ""
+
+Explanation:
+
+Remove "dc" from the string, leaving "ab" as the remaining string.
+Remove "ab" from the string, leaving "" as the remaining string.
+No further operations are possible. Thus, the resulting string after all possible removals is "".
 ```
 
+**Example 3:**
+
+```
+Input: s = "zadb"
+
+Output: "db"
+
+Explanation:
+
+Remove "za" from the string, leaving "db" as the remaining string.
+No further operations are possible. Thus, the resulting string after all possible removals is "db".
+```
 
 ## 结语
 
