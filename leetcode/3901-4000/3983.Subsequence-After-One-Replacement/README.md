@@ -1,28 +1,37 @@
 # [3983.Subsequence After One Replacement][title]
 
-> [!WARNING|style:flat]
-> This question is temporarily unanswered if you have good ideas. Welcome to [Create Pull Request PR](https://github.com/kylesliu/awesome-golang-algorithm)
-
 ## Description
+You are given two strings `s` and `t` consisting of lowercase English letters.
+
+You may choose **at most** one index in `s` and replace the character at that index with any lowercase English letter.
+
+Return `true` if it is possible to make `s` a subsequence of `t`; otherwise, return `false`.
 
 **Example 1:**
 
 ```
-Input: a = "11", b = "1"
-Output: "100"
+Input: s = "cat", t = "chat"
+
+Output: true
+
+Explanation:
+
+Replace s[1] from 'a' to 'h'. The resulting string is "cht".
+"cht" is a subsequence of "chat" because we can match 'c', 'h', and 't' in order.
 ```
 
-## 题意
-> ...
+**Example 2:**
 
-## 题解
-
-### 思路1
-> ...
-Subsequence After One Replacement
-```go
 ```
+Input: s = "plane", t = "apple"
 
+Output: false
+
+Explanation:
+
+The characters 'p', 'l', and 'e' can be matched in t, but the remaining characters cannot be matched while preserving the required order.
+Even after replacing any one character in s, it is impossible to make s a subsequence of t.
+```
 
 ## 结语
 
