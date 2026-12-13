@@ -10,12 +10,11 @@ func TestSolution(t *testing.T) {
 	//	测试用例
 	cases := []struct {
 		name   string
-		inputs bool
-		expect bool
+		inputs string
+		expect string
 	}{
-		{"TestCase", true, true},
-		{"TestCase", true, true},
-		{"TestCase", false, false},
+		{"TestCase1", "a1c1e1", "abcdef"},
+		{"TestCase2", "a1b2c3d4e", "abbdcfdhe"},
 	}
 
 	//	开始测试
