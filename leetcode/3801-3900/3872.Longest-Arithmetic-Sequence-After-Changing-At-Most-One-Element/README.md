@@ -1,28 +1,39 @@
 # [3872.Longest Arithmetic Sequence After Changing At Most One Element][title]
 
-> [!WARNING|style:flat]
-> This question is temporarily unanswered if you have good ideas. Welcome to [Create Pull Request PR](https://github.com/kylesliu/awesome-golang-algorithm)
-
 ## Description
+You are given an integer array `nums`.
+
+A **subarray** is **arithmetic** if the difference between consecutive elements in the subarray is constant.
+
+You can replace **at most one** element in `nums` with any **integer**. Then, you select an arithmetic subarray from `nums`.
+
+Return an integer denoting the **maximum** length of the arithmetic subarray you can select.
 
 **Example 1:**
 
 ```
-Input: a = "11", b = "1"
-Output: "100"
+Input: nums = [9,7,5,10,1]
+
+Output: 5
+
+Explanation:
+
+Replace nums[3] = 10 with 3. The array becomes [9, 7, 5, 3, 1].
+Select the subarray [9, 7, 5, 3, 1], which is arithmetic because consecutive elements have a common difference of -2.
 ```
 
-## 题意
-> ...
+**Example 2:**
 
-## 题解
-
-### 思路1
-> ...
-Longest Arithmetic Sequence After Changing At Most One Element
-```go
 ```
+Input: nums = [1,2,6,7]
 
+Output: 3
+
+Explanation:
+
+Replace nums[0] = 1 with -2. The array becomes [-2, 2, 6, 7].
+Select the subarray [-2, 2, 6, 7], which is arithmetic because consecutive elements have a common difference of 4.
+```
 
 ## 结语
 
