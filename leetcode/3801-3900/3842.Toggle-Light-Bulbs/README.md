@@ -1,28 +1,46 @@
 # [3842.Toggle Light Bulbs][title]
 
-> [!WARNING|style:flat]
-> This question is temporarily unanswered if you have good ideas. Welcome to [Create Pull Request PR](https://github.com/kylesliu/awesome-golang-algorithm)
-
 ## Description
+You are given an array `bulbs` of integers between 1 and 100.
+
+There are 100 light bulbs numbered from 1 to 100. All of them are switched off initially.
+
+For each element `bulbs[i]` in the array `bulbs`:
+
+- If the `bulbs[i]th` light bulb is currently off, switch it on.
+- Otherwise, switch it off.
+
+Return the list of integers denoting the light bulbs that are on in the end, **sorted in ascending** order. If no bulb is on, return an empty list.
 
 **Example 1:**
 
 ```
-Input: a = "11", b = "1"
-Output: "100"
+Input: bulbs = [10,30,20,10]
+
+Output: [20,30]
+
+Explanation:
+
+The bulbs[0] = 10th light bulb is currently off. We switch it on.
+The bulbs[1] = 30th light bulb is currently off. We switch it on.
+The bulbs[2] = 20th light bulb is currently off. We switch it on.
+The bulbs[3] = 10th light bulb is currently on. We switch it off.
+In the end, the 20th and the 30th light bulbs are on.
 ```
 
-## 题意
-> ...
+**Example 2:**
 
-## 题解
-
-### 思路1
-> ...
-Toggle Light Bulbs
-```go
 ```
+Input: bulbs = [100,100]
 
+Output: []
+
+Explanation:
+
+The bulbs[0] = 100th light bulb is currently off. We switch it on.
+The bulbs[1] = 100th light bulb is currently on. We switch it off.
+In the end, no light bulb is on.
+```
 
 ## 结语
 
